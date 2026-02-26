@@ -1,0 +1,28 @@
+@import "../../../assets/styles/variable.scss";
+
+.mat-mdc-form-field{
+    //display: block;
+    width: 100%;
+}
+
+.top {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 10px;
+    
+}
+
+.mat-mdc-table .mdc-data-table__row:hover{
+    //cursor: pointer;
+    background-color:  $yellow;
+    color: white;
+}
+
+.titulop{
+    padding-top: 10px;
+}
+
+
+

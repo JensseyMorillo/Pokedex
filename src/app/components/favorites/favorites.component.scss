@@ -1,0 +1,23 @@
+.config{
+    margin-top: 10px;
+    display: flex;
+    flex-direction: row-reverse;
+}
+
+.top {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 10px;
+    
+}
+
+.mat-mdc-form-field{
+    //display: block;
+    width: 100%;
+}
+
+.titulop{
+    padding-top: 10px;
+}

@@ -1,0 +1,37 @@
+<div class="container"><div class="carta"><mat-card class="example-card">
+    <mat-card-header>
+      <div mat-card-avatar class="example-header-image"></div>
+      <mat-card-title>{{pokemon.name}}</mat-card-title>
+      <mat-card-subtitle>N° {{pokemon.id}}</mat-card-subtitle>
+    </mat-card-header>
+    <img mat-card-image src="{{pokemonimg}}" alt="Pokemon">
+    <mat-card-content><p>Agrega un Alias a tu pokemon</p>
+    </mat-card-content>
+
+    <form class="example-form">
+      <mat-form-field class="example-full-width">
+        <mat-label>Alias</mat-label>
+        <input type="text" #alias matInput [errorStateMatcher]="matcher"
+               placeholder="Pacheco" required>
+        
+        <mat-error *ngIf="emailFormControl.hasError('email') && !emailFormControl.hasError('required')">
+          Porfavor introduce un Alias
+        </mat-error>
+        <mat-error *ngIf="emailFormControl.hasError('required')">
+          Alias <strong>required</strong>
+        </mat-error>
+      </mat-form-field>
+    
+
+    <mat-card-content><p>¿Quieres añadir este pokemon a favorito? </p>
+      <p>preciona guardar</p>
+    </mat-card-content>
+    <mat-card-actions>
+      
+      <button class="guardarb" mat-button (click)="getPokemon2(pokemon.id, alias.value)">Guardar</button>
+    </mat-card-actions>
+    <div class="salir">
+    <button mat-button (click)="home()">Salir</button>
+  </div>
+  </form>
+  </mat-card></div></div>

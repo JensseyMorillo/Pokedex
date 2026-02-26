@@ -1,0 +1,29 @@
+
+<mat-dialog-actions>
+    <header>
+        <h1>Detalles</h1>
+    </header>
+
+</mat-dialog-actions>
+<div class="center">
+<div class="id"> <b>N° {{pokemon.id}}</b></div>
+<div class="nombre">{{pokemon.name}}</div>
+
+<div class="imagenespokemon">
+<img mat-card-image src="{{pokemonfront}}" alt="Pokemon">
+<img mat-card-image src="{{pokemonback}}" alt="Pokemon">
+</div><div class="imagenespokemon">
+<img mat-card-image src="{{pokemonfrontshiny}}" alt="Pokemon">
+<img mat-card-image src="{{pokemonbackshiny}}" alt="Pokemon">
+</div>
+<div class="tipo">
+    <b>Tipos: </b><div class="{{pokemonType}}">{{pokemonType}}</div><div class="{{pokemonType2}}">{{pokemonType2}}</div>
+</div>
+<div class="habilidades">
+<b>Habilidad 1:</b> {{pokeabilities}}
+<b>Habilidad 2:</b> {{pokeabilities2}}
+</div>
+</div>
+<mat-dialog-actions align="end">
+    <button mat-raised-button color="primary"  matDialogClose >cerrar</button>
+    </mat-dialog-actions>
